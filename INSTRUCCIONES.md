@@ -36,16 +36,21 @@ Temas de temporada que pueden reemplazar el ángulo (no el servicio): diciembre 
 `python3 herramientas/generar.py publicaciones/AAAA-MM-DD.json imagenes/AAAA-MM-DD-servicio.jpg`
 El JSON tiene `servicio`, `etiqueta` (2–3 palabras), `titulo` (2 líneas; la parte clave entre `*asteriscos*` sale en naranja; máx. ~20 caracteres por línea), `frase` (una línea, máx. ~45 caracteres), `preguntas` (3 preguntas cortas, máx. ~22 caracteres cada una) y `llamado` (máx. ~32 caracteres). Mirar la imagen generada antes de publicar: si algo se corta o se monta, acortar el texto y volver a generar.
 
+## Reel (video)
+
+`python3 herramientas/video.py publicaciones/AAAA-MM-DD.json videos/AAAA-MM-DD-servicio.mp4`
+Usa el mismo JSON de la imagen y genera un video vertical de 13 s con música propia (herramientas/musica_reel.m4a): gancho con título y dibujo, "¿Te pasa esto?" con las 3 preguntas, y llamado con logo y WhatsApp. Para revisar antes, `... videos/x.mp4 --cuadros` guarda 3 cuadros clave como PNG: mirarlos y acortar textos si algo se corta.
+
 URL pública de cada imagen: `https://raw.githubusercontent.com/dcservteccontacto-debug/contenido-dc/main/imagenes/<archivo>`
 
 ## Buffer
 
 - Organización: `6b1577ceed78690832f64f6e` (zona horaria America/Santiago)
-- Instagram (empresa): canal `6b1579015ead0a865d332b9b` → `metadata.instagram = {type: "post", shouldShareToFeed: true}`
-- Facebook (página DC Servicio Técnico): canal `6b157a255ead0a865d335564` → `metadata.facebook = {type: "post"}`
-- TikTok (@dc_servicio_tecnico): canal `6b15897b5ead0a865d344a12` → `metadata.tiktok = {title: "<título corto de la imagen>"}`; se publica la misma imagen como foto. Texto más corto que en Instagram (300 a 450 caracteres), sin web, 6 a 8 hashtags.
+- Instagram (empresa): canal `6b1579015ead0a865d332b9b` → **reel**: asset `{video: {url, metadata: {title, thumbnailOffset: 2500}}}` y `metadata.instagram = {type: "reel", shouldShareToFeed: true}`
+- Facebook (página DC Servicio Técnico): canal `6b157a255ead0a865d335564` → **imagen**: asset `{image: {url, metadata: {altText}}}` y `metadata.facebook = {type: "post"}`
+- TikTok (@dc_servicio_tecnico): canal `6b15897b5ead0a865d344a12` → `metadata.tiktok = {title: "<título corto de la imagen>"}`; se publica el **reel** como video (asset `{video: {url, metadata: {title}}}`). Texto más corto que en Instagram (300 a 450 caracteres), sin web, 6 a 8 hashtags.
 - `schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt` = ese día a las **18:30** hora de Chile (offset tomado de `get_account.currentTime`).
-- Imagen como asset `{image: {url, metadata: {altText}}}`.
+- URL pública de cada video: `https://raw.githubusercontent.com/dcservteccontacto-debug/contenido-dc/main/videos/<archivo>`
 
 ## Registro
 
