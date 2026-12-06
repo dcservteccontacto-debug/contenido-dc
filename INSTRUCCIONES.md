@@ -29,7 +29,7 @@ Temas de temporada que pueden reemplazar el ángulo (no el servicio): diciembre 
 - **Objetivo: que la persona se preocupe o se identifique y escriba por WhatsApp.** Mostrar el problema y dejar la duda. **No dar la solución ni consejos paso a paso** (eso lo resuelve Dorian en la visita).
 - Sin precios, sin estadísticas ni cifras inventadas, sin testimonios ni clientes inventados, sin prometer resultados.
 - Texto (caption) de 500 a 900 caracteres: primera línea con gancho (pregunta o alerta, se ve antes del "más"); 2–4 líneas del problema; 3 señales de alerta con emoji; cierre con llamado a escribir; firma con nombre, "instalador eléctrico autorizado SEC", zona, WhatsApp y web; 8 a 12 hashtags locales y del servicio (#ElMonte #Talagante #IslaDeMaipo #Peñaflor #ServicioTecnico …).
-- En Instagram la web va como "dcserviciotecnico.netlify.app (link en la bio)". En Facebook va sin "(link en la bio)".
+- La web **dcserviciotecnico.netlify.app** va siempre: en Instagram como "dcserviciotecnico.netlify.app (link en la bio)"; en Facebook y en el aviso de WhatsApp tal cual (ahí se puede tocar); la imagen y el reel ya la muestran.
 
 ## Imagen
 
@@ -41,6 +41,10 @@ El JSON tiene `servicio`, `etiqueta` (2–3 palabras), `titulo` (2 líneas; la p
 `python3 herramientas/video.py publicaciones/AAAA-MM-DD.json videos/AAAA-MM-DD-servicio.mp4`
 Usa el mismo JSON de la imagen y genera un video vertical de 13 s con música propia (herramientas/musica_reel.m4a): gancho con título y dibujo, "¿Te pasa esto?" con las 3 preguntas, y llamado con logo y WhatsApp. Para revisar antes, `... videos/x.mp4 --cuadros` guarda 3 cuadros clave como PNG: mirarlos y acortar textos si algo se corta.
 
+## Historia de Instagram (lleva visitas a la web)
+
+`python3 herramientas/video.py publicaciones/AAAA-MM-DD.json imagenes/AAAA-MM-DD-servicio-historia.jpg --historia` genera la imagen vertical del cierre (logo, llamado, WhatsApp y web). Se publica como historia con **sticker de enlace** a la web, 15 minutos después del reel. Es la única forma de que en Instagram la web se pueda tocar.
+
 URL pública de cada imagen: `https://raw.githubusercontent.com/dcservteccontacto-debug/contenido-dc/main/imagenes/<archivo>`
 
 ## Buffer
@@ -50,6 +54,7 @@ URL pública de cada imagen: `https://raw.githubusercontent.com/dcservteccontact
 - Facebook (página DC Servicio Técnico): canal `6b157a255ead0a865d335564` → **imagen**: asset `{image: {url, metadata: {altText}}}` y `metadata.facebook = {type: "post"}`
 - TikTok (@dc_servicio_tecnico): canal `6b15897b5ead0a865d344a12` → `metadata.tiktok = {title: "<título corto de la imagen>"}`; se publica el **reel** como video (asset `{video: {url, metadata: {title}}}`). Texto más corto que en Instagram (300 a 450 caracteres), sin web, 6 a 8 hashtags.
 - `schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt` = ese día a las **18:30** hora de Chile (offset tomado de `get_account.currentTime`).
+- Historia de Instagram: mismo canal de Instagram, asset `{image: {url de la imagen -historia.jpg, metadata: {altText}}}`, `metadata.instagram = {type: "story", shouldShareToFeed: false, link: "https://dcserviciotecnico.netlify.app/"}`, texto corto (una línea), dueAt 15 minutos después del reel.
 - URL pública de cada video: `https://raw.githubusercontent.com/dcservteccontacto-debug/contenido-dc/main/videos/<archivo>`
 
 ## Registro
