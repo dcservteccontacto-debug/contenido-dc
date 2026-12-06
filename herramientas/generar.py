@@ -20,7 +20,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 W, H = 1080, 1350
 NAVY = (15, 39, 66); ORANGE = (244, 165, 35); WHITE = (255, 255, 255); RED = (230, 57, 46)
 WHATSAPP = '+56 9 3696 0695'
-FIRMA = 'Dorian Contreras · Instalador eléctrico autorizado SEC · El Monte'
+FIRMA = 'Dorian Contreras · Instalador autorizado SEC'
+WEB = 'dcserviciotecnico.netlify.app'
 
 def F(size, w=800, cond=True):
     return ImageFont.truetype(os.path.join(HERE, 'fonts', f"barlow{'-condensed' if cond else ''}-latin-{w}-normal.woff"), size)
@@ -176,6 +177,7 @@ def render(spec, out):
     d.text((x0, band_y + 12), spec['llamado'], font=F(40, 800), fill=NAVY)
     d.text((x0, band_y + 56), 'WhatsApp ' + WHATSAPP, font=F(56 if bh > 160 else 50, 900), fill=NAVY)
     d.text((x0, band_y + bh - 40), FIRMA, font=F(24, 600, cond=False), fill=NAVY)
+    wf = F(28, 800); d.text((W - 52 - wf.getlength(WEB), band_y + bh - 42), WEB, font=wf, fill=NAVY)
     im.convert('RGB').save(out, quality=92)
     return out
 

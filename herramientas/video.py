@@ -1,6 +1,7 @@
 """Genera el reel vertical (1080x1920, 13 s, con música) a partir del mismo JSON de la imagen.
 
 Uso:  python3 herramientas/video.py publicaciones/AAAA-MM-DD.json videos/AAAA-MM-DD-servicio.mp4
+      python3 herramientas/video.py publicaciones/AAAA-MM-DD.json imagenes/AAAA-MM-DD-servicio-historia.jpg --historia
 
 Escenas: 0–4 s gancho (etiqueta, título, dibujo, frase) · 4–8,5 s "¿Te pasa esto?" con las 3 preguntas ·
 8,5–13 s llamado (logo, llamado, WhatsApp, firma). Usa herramientas/musica_reel.m4a."""
@@ -60,6 +61,7 @@ def build(spec):
     S['nombre'] = G.text_block(['Dorian Contreras'], 72)
     S['sec'] = G.text_block(['Instalador eléctrico autorizado SEC'], 48, (200, 214, 230), 600)
     S['zona'] = G.text_block(['El Monte y alrededores'], 44, (200, 214, 230), 600)
+    S['web'] = G.text_block([G.WEB], 54, G.WHITE, 700)
     return S
 
 def frame(S, t):
@@ -94,9 +96,10 @@ def frame(S, t):
         paste(im, S['llamado'], W / 2, 830, ease(prog(t, 9.0, 9.4)))
         beat = .02 * math.sin((t - 10) * 5) if t > 10 else 0
         paste(im, S['wa'], W / 2, 990, ease(prog(t, 9.3, 9.7)), .9 + .1 * back(prog(t, 9.3, 9.8)) + beat)
-        paste(im, S['nombre'], W / 2, 1150, ease(prog(t, 9.7, 10.1)))
-        paste(im, S['sec'], W / 2, 1230, ease(prog(t, 9.8, 10.2)))
-        paste(im, S['zona'], W / 2, 1295, ease(prog(t, 9.9, 10.3)))
+        paste(im, S['nombre'], W / 2, 1170, ease(prog(t, 9.7, 10.1)))
+        paste(im, S['sec'], W / 2, 1245, ease(prog(t, 9.8, 10.2)))
+        paste(im, S['web'], W / 2, 1090, ease(prog(t, 9.6, 10.0)))
+        paste(im, S['zona'], W / 2, 1305, ease(prog(t, 9.9, 10.3)))
     return im
 
 def render(spec, out):
@@ -113,7 +116,9 @@ def render(spec, out):
 
 if __name__ == '__main__':
     spec = json.load(open(sys.argv[1], encoding='utf-8'))
-    if len(sys.argv) > 3 and sys.argv[3] == '--cuadros':  # revisar 3 cuadros clave como PNG
+    if len(sys.argv) > 3 and sys.argv[3] == '--historia':  # imagen 1080x1920 del cierre, para la historia de Instagram
+        frame(build(spec), 12.0).convert('RGB').save(sys.argv[2], quality=92); print(sys.argv[2])
+    elif len(sys.argv) > 3 and sys.argv[3] == '--cuadros':  # revisar 3 cuadros clave como PNG
         S = build(spec)
         for t in (2.5, 7.0, 11.5): frame(S, t).convert('RGB').save(sys.argv[2].replace('.mp4', f'_{t:04.1f}.png'))
     else:
