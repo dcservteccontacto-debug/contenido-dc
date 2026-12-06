@@ -1,0 +1,15 @@
+{
+ "servicio": "electricidad",
+ "etiqueta": "Luces de Navidad",
+ "titulo": [
+  "¿Tus luces navideñas",
+  "*aguantan* tu enchufe?"
+ ],
+ "frase": "Una zapatilla recargada puede iniciar un incendio.",
+ "preguntas": [
+  "¿Enchufes tibios?",
+  "¿Salta el automático?",
+  "¿Olor a quemado?"
+ ],
+ "llamado": "Agenda tu revisión navideña"
+}

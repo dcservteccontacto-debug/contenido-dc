@@ -1,0 +1,51 @@
+# Publicaciones de DC Servicio Técnico
+
+Este repositorio guarda las imágenes y el registro de las publicaciones automáticas de **DC Servicio Técnico** (Dorian Contreras), que se programan en Buffer para Instagram y Facebook. Es público solo para que Buffer pueda descargar las imágenes: no guardar aquí nada privado.
+
+## El negocio
+
+- Técnico a domicilio en **El Monte y alrededores** (Talagante, Isla de Maipo, Peñaflor, Padre Hurtado).
+- Dorian Contreras, técnico eléctrico titulado e **instalador eléctrico autorizado SEC clase B**, con experiencia en redes de fibra y cobre.
+- WhatsApp: **+56 9 3696 0695** · Web: **dcserviciotecnico.netlify.app** · Instagram: @dc.servtec.contacto
+- Garantía de 30 días · Cotización sin compromiso · Visita sin costo si contrata.
+
+## Los 7 servicios (rotan en este orden)
+
+| # | `servicio` | Servicio | Ángulos posibles (variar; no repetir el mismo ángulo dentro de 4 semanas) |
+|---|---|---|---|
+| 1 | `electricidad` | Servicios eléctricos: enchufes, interruptores, puntos de luz, tableros, diferenciales, TE1 | automático que salta; enchufes tibios; zapatillas sobrecargadas; tablero antiguo sin diferencial; luces que parpadean; casa nueva o ampliación |
+| 2 | `wifi` | Mejora de WiFi: repetidores, access points, mesh | piezas sin señal; se corta en videollamadas; lento de noche; teletrabajo; muchos equipos conectados; router mal ubicado |
+| 3 | `camaras` | Cámaras de seguridad con vista en el celular | graban cuando importa; vacaciones; cámaras que se desconectan; imagen borrosa de noche; ver la casa desde el trabajo |
+| 4 | `red` | Puntos de red con cable UTP | consola o TV que se traba; teletrabajo estable; WiFi saturado; cable mal hecho |
+| 5 | `cable` | Retiro de cable en desuso (coaxial, telefónico, cámaras) para liberar ductos para la fibra | no pudieron instalar la fibra; ductos tapados; cables viejos a la vista; condominios |
+| 6 | `equipos` | Configuración de equipos: PC, Smart TV, decodificadores, impresoras | Smart TV sin apps; impresora que no imprime por WiFi; equipo nuevo sin configurar |
+| 7 | `domotica` | Domótica básica: luces y enchufes controlados desde el celular | luces que se apagan solas al salir; simular que hay gente en casa; encender la estufa antes de llegar |
+
+Temas de temporada que pueden reemplazar el ángulo (no el servicio): diciembre luces de Navidad (electricidad); enero–febrero aire acondicionado y vacaciones (electricidad, cámaras); junio–agosto estufas y calefactores (electricidad); septiembre Fiestas Patrias.
+
+## Estilo de cada publicación
+
+- Español de Chile, cercano y directo, de tú.
+- **Objetivo: que la persona se preocupe o se identifique y escriba por WhatsApp.** Mostrar el problema y dejar la duda. **No dar la solución ni consejos paso a paso** (eso lo resuelve Dorian en la visita).
+- Sin precios, sin estadísticas ni cifras inventadas, sin testimonios ni clientes inventados, sin prometer resultados.
+- Texto (caption) de 500 a 900 caracteres: primera línea con gancho (pregunta o alerta, se ve antes del "más"); 2–4 líneas del problema; 3 señales de alerta con emoji; cierre con llamado a escribir; firma con nombre, "instalador eléctrico autorizado SEC", zona, WhatsApp y web; 8 a 12 hashtags locales y del servicio (#ElMonte #Talagante #IslaDeMaipo #Peñaflor #ServicioTecnico …).
+- En Instagram la web va como "dcserviciotecnico.netlify.app (link en la bio)". En Facebook va sin "(link en la bio)".
+
+## Imagen
+
+`python3 herramientas/generar.py publicaciones/AAAA-MM-DD.json imagenes/AAAA-MM-DD-servicio.jpg`
+El JSON tiene `servicio`, `etiqueta` (2–3 palabras), `titulo` (2 líneas; la parte clave entre `*asteriscos*` sale en naranja; máx. ~20 caracteres por línea), `frase` (una línea, máx. ~45 caracteres), `preguntas` (3 preguntas cortas, máx. ~22 caracteres cada una) y `llamado` (máx. ~32 caracteres). Mirar la imagen generada antes de publicar: si algo se corta o se monta, acortar el texto y volver a generar.
+
+URL pública de cada imagen: `https://raw.githubusercontent.com/dcservteccontacto-debug/contenido-dc/main/imagenes/<archivo>`
+
+## Buffer
+
+- Organización: `6b1577ceed78690832f64f6e` (zona horaria America/Santiago)
+- Instagram (empresa): canal `6b1579015ead0a865d332b9b` → `metadata.instagram = {type: "post", shouldShareToFeed: true}`
+- Facebook (página DC Servicio Técnico): canal `6b157a255ead0a865d335564` → `metadata.facebook = {type: "post"}`
+- `schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt` = ese día a las **18:30** hora de Chile (offset tomado de `get_account.currentTime`).
+- Imagen como asset `{image: {url, metadata: {altText}}}`.
+
+## Registro
+
+`registro.json` lleva una entrada por publicación: fecha, servicio, ángulo, título, archivo de imagen e IDs de Buffer. Leerlo antes de elegir el tema para seguir la rotación y no repetir ángulos.
