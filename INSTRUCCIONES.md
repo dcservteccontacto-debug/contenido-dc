@@ -1,12 +1,12 @@
 # Publicaciones de DC Servicio Técnico
 
-Este repositorio guarda las imágenes y el registro de las publicaciones automáticas de **DC Servicio Técnico** (Dorian Contreras), que se programan en Buffer para Instagram y Facebook. Es público solo para que Buffer pueda descargar las imágenes: no guardar aquí nada privado.
+Este repositorio guarda las imágenes y el registro de las publicaciones automáticas de **DC Servicio Técnico** (Dorian Contreras), que se programan en Buffer para Instagram, Facebook y TikTok. Es público solo para que Buffer pueda descargar las imágenes: no guardar aquí nada privado.
 
 ## El negocio
 
 - Técnico a domicilio en **El Monte y alrededores** (Talagante, Isla de Maipo, Peñaflor, Padre Hurtado).
 - Dorian Contreras, técnico eléctrico titulado e **instalador eléctrico autorizado SEC clase B**, con experiencia en redes de fibra y cobre.
-- WhatsApp: **+56 9 3696 0695** · Web: **dcserviciotecnico.netlify.app** · Instagram: @dc.servtec.contacto
+- WhatsApp: **+56 9 3696 0695** · Web: **dcserviciotecnico.netlify.app** · Instagram: @dc.servtec.contacto · TikTok: @dc_servicio_tecnico
 - Garantía de 30 días · Cotización sin compromiso · Visita sin costo si contrata.
 
 ## Los 7 servicios (rotan en este orden)
@@ -43,6 +43,7 @@ URL pública de cada imagen: `https://raw.githubusercontent.com/dcservteccontact
 - Organización: `6b1577ceed78690832f64f6e` (zona horaria America/Santiago)
 - Instagram (empresa): canal `6b1579015ead0a865d332b9b` → `metadata.instagram = {type: "post", shouldShareToFeed: true}`
 - Facebook (página DC Servicio Técnico): canal `6b157a255ead0a865d335564` → `metadata.facebook = {type: "post"}`
+- TikTok (@dc_servicio_tecnico): canal `6b15897b5ead0a865d344a12` → `metadata.tiktok = {title: "<título corto de la imagen>"}`; se publica la misma imagen como foto. Texto más corto que en Instagram (300 a 450 caracteres), sin web, 6 a 8 hashtags.
 - `schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt` = ese día a las **18:30** hora de Chile (offset tomado de `get_account.currentTime`).
 - Imagen como asset `{image: {url, metadata: {altText}}}`.
 
