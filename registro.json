@@ -1,1 +1,14 @@
-[]
+[
+ {
+  "fecha": "2026-12-06",
+  "servicio": "electricidad",
+  "angulo": "luces de Navidad / zapatillas sobrecargadas",
+  "titulo": "¿Tus luces navideñas aguantan tu enchufe?",
+  "imagen": "imagenes/2026-12-06-electricidad.jpg",
+  "buffer": {
+   "instagram": "6b157b964ccbba690ccc59d0",
+   "facebook": "6b157b960d042fd288c40ad9"
+  },
+  "hora": "18:30"
+ }
+]
