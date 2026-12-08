@@ -15,5 +15,23 @@
   "whatsapp": "🎄⚠️ *¿Ya conectaste las luces de Navidad?* (aviso entregado en el chat)",
   "video": "videos/2026-12-06-electricidad.mp4",
   "historia": "imagenes/2026-12-06-electricidad-historia.jpg"
+ },
+ {
+  "fecha": "2026-12-08",
+  "servicio": "wifi",
+  "angulo": "muchos equipos conectados / visitas de fin de año",
+  "titulo": "¿Tu WiFi aguanta las visitas?",
+  "imagen": "imagenes/2026-12-08-wifi.jpg",
+  "historia": "imagenes/2026-12-08-wifi-historia.jpg",
+  "video": "videos/2026-12-08-wifi.mp4",
+  "whatsapp": "publicaciones/2026-12-08-whatsapp.txt",
+  "buffer": {
+   "instagram": "6b17fb53a4ce09588b220d8b",
+   "facebook": "6b17fb54b33605d1190f7de3",
+   "tiktok": "6b17fb5564c225a48726f814",
+   "instagram_historia": "6b17fb55a3f379b28c9d69ab"
+  },
+  "hora": "18:30",
+  "hora_historia": "18:45"
  }
 ]
