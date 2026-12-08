@@ -1,0 +1,15 @@
+{
+ "servicio": "wifi",
+ "etiqueta": "WiFi en las fiestas",
+ "titulo": [
+  "¿Tu WiFi aguanta",
+  "*las visitas*?"
+ ],
+ "frase": "Más equipos conectados, más cortes.",
+ "preguntas": [
+  "¿Se corta el video?",
+  "¿Piezas sin señal?",
+  "¿Lento de noche?"
+ ],
+ "llamado": "Revisa tu WiFi antes de Navidad"
+}
