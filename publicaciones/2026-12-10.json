@@ -1,0 +1,15 @@
+{
+ "servicio": "camaras",
+ "etiqueta": "Cámaras en vacaciones",
+ "titulo": [
+  "¿Quién cuida tu casa",
+  "*en vacaciones*?"
+ ],
+ "frase": "La casa sola y tú lejos, sin poder mirar.",
+ "preguntas": [
+  "¿Graban de noche?",
+  "¿Se desconectan?",
+  "¿Las ves en el celu?"
+ ],
+ "llamado": "Revisa tus cámaras antes de irte"
+}
