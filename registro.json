@@ -33,5 +33,23 @@
   },
   "hora": "18:30",
   "hora_historia": "18:45"
+ },
+ {
+  "fecha": "2026-12-10",
+  "servicio": "camaras",
+  "angulo": "vacaciones / casa sola en las fiestas",
+  "titulo": "¿Quién cuida tu casa en vacaciones?",
+  "imagen": "imagenes/2026-12-10-camaras.jpg",
+  "historia": "imagenes/2026-12-10-camaras-historia.jpg",
+  "video": "videos/2026-12-10-camaras.mp4",
+  "whatsapp": "publicaciones/2026-12-10-whatsapp.txt",
+  "buffer": {
+   "instagram": "6b1a9e60649fb3970ee8a653",
+   "facebook": "6b1a9e6e649fb3970ee8aa51",
+   "tiktok": "6b1a9e6f4b3ea34360cb4af4",
+   "instagram_historia": "6b1a9e700cf73148a37874af"
+  },
+  "hora": "18:30",
+  "hora_historia": "18:45"
  }
 ]
