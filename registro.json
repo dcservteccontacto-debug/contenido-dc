@@ -63,13 +63,12 @@
   "whatsapp": "publicaciones/2026-12-12-whatsapp.txt",
   "textos": "publicaciones/2026-12-12-textos.txt",
   "buffer": {
-   "instagram": null,
-   "facebook": null,
-   "tiktok": null,
-   "instagram_historia": null
+   "instagram": "6b1d4815e4127730e161b075",
+   "facebook": "6b1d4815f30f22d706c946ed",
+   "tiktok": "6b1d4816e4127730e161b078",
+   "instagram_historia": "6b1d4816e4127730e161b079"
   },
   "hora": "18:30",
-  "hora_historia": "18:45",
-  "nota": "NO programado: la cuenta de Buffer conectada (decegeman@gmail.com, org 6b1a9fe397aea3f1e697476e) no tiene canales; create_post en Facebook respondió 403 Access denied."
+  "hora_historia": "18:45"
  }
 ]

@@ -50,6 +50,8 @@ URL pública de cada imagen: `https://raw.githubusercontent.com/dcservteccontact
 ## Buffer
 
 - Organización: `6b1577ceed78690832f64f6e` (zona horaria America/Santiago)
+- **Revisión obligatoria antes de todo:** al empezar, llamar a `get_account` y confirmar que `email` sea **dc.servtec.contacto@gmail.com** y que la organización `6b1577ceed78690832f64f6e` aparezca, y con `list_channels` que estén los 3 canales de abajo. Si no, avisar a Dorian de inmediato con una notificación ("Buffer está conectado con otra cuenta: reconecta el conector de Buffer en Claude con dc.servtec.contacto@gmail.com"), igual generar imagen, reel, historia y aviso, dejar los textos en `publicaciones/AAAA-MM-DD-textos.txt` y anotar en el registro que no se programó.
+- Los archivos se suben primero con `upload_asset` (url pública de raw.githubusercontent.com) y se adjuntan en `create_post` por el `id` que devuelve.
 - Instagram (empresa): canal `6b1579015ead0a865d332b9b` → **reel**: asset `{video: {url, metadata: {title, thumbnailOffset: 2500}}}` y `metadata.instagram = {type: "reel", shouldShareToFeed: true}`
 - Facebook (página DC Servicio Técnico): canal `6b157a255ead0a865d335564` → **imagen**: asset `{image: {url, metadata: {altText}}}` y `metadata.facebook = {type: "post"}`
 - TikTok (@dc_servicio_tecnico): canal `6b15897b5ead0a865d344a12` → `metadata.tiktok = {title: "<título corto de la imagen>"}`; se publica el **reel** como video (asset `{video: {url, metadata: {title}}}`). Texto más corto que en Instagram (300 a 450 caracteres), sin web, 6 a 8 hashtags.
