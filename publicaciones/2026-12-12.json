@@ -1,0 +1,15 @@
+{
+ "servicio": "red",
+ "etiqueta": "Puntos de red",
+ "titulo": [
+  "¿Se traba la consola",
+  "*justo en lo mejor*?"
+ ],
+ "frase": "El WiFi no da abasto y todo se congela.",
+ "preguntas": [
+  "¿Lag en la consola?",
+  "¿Se pega la tele?",
+  "¿Router muy lejos?"
+ ],
+ "llamado": "Que no se trabe en Navidad"
+}
