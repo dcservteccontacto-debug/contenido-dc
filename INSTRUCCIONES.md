@@ -31,6 +31,14 @@ Temas de temporada que pueden reemplazar el ángulo (no el servicio): diciembre 
 - Texto (caption) de 500 a 900 caracteres: primera línea con gancho (pregunta o alerta, se ve antes del "más"); 2–4 líneas del problema; 3 señales de alerta con emoji; cierre con llamado a escribir; firma con nombre, "instalador eléctrico autorizado SEC", zona, WhatsApp y web; 8 a 12 hashtags locales y del servicio (#ElMonte #Talagante #IslaDeMaipo #Peñaflor #ServicioTecnico …).
 - La web **dcserviciotecnico.netlify.app** va siempre: en Instagram como "dcserviciotecnico.netlify.app (link en la bio)"; en Facebook y en el aviso de WhatsApp tal cual (ahí se puede tocar); la imagen y el reel ya la muestran.
 
+## Aviso para grupos de Facebook
+
+Cada publicación lleva también un texto para que Dorian lo comparta a mano (con la imagen) en grupos de Facebook de vecinos y compraventa de El Monte, Talagante, Isla de Maipo, Peñaflor y Padre Hurtado. Se guarda en `publicaciones/AAAA-MM-DD-grupos.txt`.
+- Mismo tema y enfoque (preocupar o identificar y llevar a escribir por WhatsApp, sin dar la solución, sin precios, cifras ni testimonios inventados).
+- Tono de vecino de la zona que comenta algo, no de aviso publicitario: empezar con un saludo o pregunta a los vecinos; 3 a 4 párrafos cortos; 2 a 4 emojis; **sin asteriscos** (Facebook no los pone en negrita) y **sin hashtags**.
+- Variar el comienzo y la redacción respecto del aviso de WhatsApp y del caption, para que no se vea copiado en varios grupos.
+- Terminar con: "Dorian Contreras · Instalador eléctrico autorizado SEC · El Monte y alrededores", "📲 +56 9 3696 0695" y "🌐 dcserviciotecnico.netlify.app".
+
 ## Imagen
 
 `python3 herramientas/generar.py publicaciones/AAAA-MM-DD.json imagenes/AAAA-MM-DD-servicio.jpg`
