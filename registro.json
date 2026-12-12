@@ -51,5 +51,25 @@
   },
   "hora": "18:30",
   "hora_historia": "18:45"
+ },
+ {
+  "fecha": "2026-12-12",
+  "servicio": "red",
+  "angulo": "consola o TV que se traba / Navidad",
+  "titulo": "¿Se traba la consola justo en lo mejor?",
+  "imagen": "imagenes/2026-12-12-red.jpg",
+  "historia": "imagenes/2026-12-12-red-historia.jpg",
+  "video": "videos/2026-12-12-red.mp4",
+  "whatsapp": "publicaciones/2026-12-12-whatsapp.txt",
+  "textos": "publicaciones/2026-12-12-textos.txt",
+  "buffer": {
+   "instagram": null,
+   "facebook": null,
+   "tiktok": null,
+   "instagram_historia": null
+  },
+  "hora": "18:30",
+  "hora_historia": "18:45",
+  "nota": "NO programado: la cuenta de Buffer conectada (decegeman@gmail.com, org 6b1a9fe397aea3f1e697476e) no tiene canales; create_post en Facebook respondió 403 Access denied."
  }
 ]
