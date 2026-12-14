@@ -1,0 +1,15 @@
+{
+ "servicio": "cable",
+ "etiqueta": "Retiro de cables",
+ "titulo": [
+  "¿No pudieron",
+  "*instalar la fibra*?"
+ ],
+ "frase": "Ductos tapados con cables que ya no usas.",
+ "preguntas": [
+  "¿Ducto tapado?",
+  "¿Cables viejos?",
+  "¿Sin fibra aún?"
+ ],
+ "llamado": "Libera el ducto para la fibra"
+}
