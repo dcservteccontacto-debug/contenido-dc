@@ -71,5 +71,25 @@
   "hora": "18:30",
   "hora_historia": "18:45",
   "grupos_facebook": "publicaciones/2026-12-12-grupos.txt"
+ },
+ {
+  "fecha": "2026-12-14",
+  "servicio": "cable",
+  "angulo": "no pudieron instalar la fibra / ductos tapados",
+  "titulo": "¿No pudieron instalar la fibra?",
+  "imagen": "imagenes/2026-12-14-cable.jpg",
+  "historia": "imagenes/2026-12-14-cable-historia.jpg",
+  "video": "videos/2026-12-14-cable.mp4",
+  "whatsapp": "publicaciones/2026-12-14-whatsapp.txt",
+  "textos": "publicaciones/2026-12-14-textos.txt",
+  "grupos_facebook": "publicaciones/2026-12-14-grupos.txt",
+  "buffer": {
+   "instagram": "6b1fe45ecf7b3ca61e4d24ce",
+   "facebook": "6b1fe45fbdfa662675369a35",
+   "tiktok": "6b1fe45ff21911db665547c3",
+   "instagram_historia": "6b1fe460f21911db6655488a"
+  },
+  "hora": "18:30",
+  "hora_historia": "18:45"
  }
 ]
