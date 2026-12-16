@@ -91,5 +91,25 @@
   },
   "hora": "18:30",
   "hora_historia": "18:45"
+ },
+ {
+  "fecha": "2026-12-16",
+  "servicio": "equipos",
+  "angulo": "equipo nuevo sin configurar / regalos de Navidad",
+  "titulo": "¿Equipo nuevo y sin configurar?",
+  "imagen": "imagenes/2026-12-16-equipos.jpg",
+  "historia": "imagenes/2026-12-16-equipos-historia.jpg",
+  "video": "videos/2026-12-16-equipos.mp4",
+  "whatsapp": "publicaciones/2026-12-16-whatsapp.txt",
+  "textos": "publicaciones/2026-12-16-textos.txt",
+  "grupos_facebook": "publicaciones/2026-12-16-grupos.txt",
+  "buffer": {
+   "instagram": "6b2287567d3720de8c275b04",
+   "facebook": "6b228756ef06ad34b80601da",
+   "tiktok": "6b228757ef06ad34b80601dc",
+   "instagram_historia": "6b2287579fe6e1b32a87059f"
+  },
+  "hora": "18:30",
+  "hora_historia": "18:45"
  }
 ]
