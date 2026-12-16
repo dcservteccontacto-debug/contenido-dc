@@ -1,0 +1,15 @@
+{
+ "servicio": "equipos",
+ "etiqueta": "Regalos de Navidad",
+ "titulo": [
+  "¿Equipo nuevo",
+  "y *sin configurar*?"
+ ],
+ "frase": "Que el regalo no se quede en la caja.",
+ "preguntas": [
+  "¿Smart TV sin apps?",
+  "¿PC a medio instalar?",
+  "¿No toma el WiFi?"
+ ],
+ "llamado": "Deja listo tu equipo nuevo"
+}
