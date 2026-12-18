@@ -111,5 +111,25 @@
   },
   "hora": "18:30",
   "hora_historia": "18:45"
+ },
+ {
+  "fecha": "2026-12-18",
+  "servicio": "domotica",
+  "angulo": "simular que hay gente en casa / viajes de fin de año",
+  "titulo": "¿Te vas y la casa queda a oscuras?",
+  "imagen": "imagenes/2026-12-18-domotica.jpg",
+  "historia": "imagenes/2026-12-18-domotica-historia.jpg",
+  "video": "videos/2026-12-18-domotica.mp4",
+  "whatsapp": "publicaciones/2026-12-18-whatsapp.txt",
+  "textos": "publicaciones/2026-12-18-textos.txt",
+  "grupos_facebook": "publicaciones/2026-12-18-grupos.txt",
+  "buffer": {
+   "instagram": "6b252a563eb12fc3b6f173d6",
+   "facebook": "6b252a57860507697de7dd52",
+   "tiktok": "6b252a573eb12fc3b6f17402",
+   "instagram_historia": "6b252a58897aab219c5b0f31"
+  },
+  "hora": "18:30",
+  "hora_historia": "18:45"
  }
 ]
