@@ -1,0 +1,15 @@
+{
+ "servicio": "domotica",
+ "etiqueta": "Casa sola",
+ "titulo": [
+  "¿Te vas y la casa",
+  "*queda a oscuras*?"
+ ],
+ "frase": "Una casa a oscuras avisa que no hay nadie.",
+ "preguntas": [
+  "¿Sales varios días?",
+  "¿Todo a oscuras?",
+  "¿Nadie prende la luz?"
+ ],
+ "llamado": "Que tu casa no se vea sola"
+}
