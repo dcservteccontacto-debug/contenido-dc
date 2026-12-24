@@ -1,0 +1,15 @@
+{
+ "servicio": "electricidad",
+ "etiqueta": "Cena de Nochebuena",
+ "titulo": [
+  "¿Salta el automático",
+  "*en plena cena*?"
+ ],
+ "frase": "Horno, hervidor y luces, todo a la vez.",
+ "preguntas": [
+  "¿Se corta al cocinar?",
+  "¿Luces que parpadean?",
+  "¿Tablero antiguo?"
+ ],
+ "llamado": "Que no se corte en la cena"
+}
