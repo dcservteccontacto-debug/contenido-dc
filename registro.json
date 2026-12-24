@@ -131,5 +131,25 @@
   },
   "hora": "18:30",
   "hora_historia": "18:45"
+ },
+ {
+  "fecha": "2026-12-24",
+  "servicio": "electricidad",
+  "angulo": "automático que salta / cena de Nochebuena",
+  "titulo": "¿Salta el automático en plena cena?",
+  "imagen": "imagenes/2026-12-24-electricidad.jpg",
+  "historia": "imagenes/2026-12-24-electricidad-historia.jpg",
+  "video": "videos/2026-12-24-electricidad.mp4",
+  "whatsapp": "publicaciones/2026-12-24-whatsapp.txt",
+  "textos": "publicaciones/2026-12-24-textos.txt",
+  "grupos_facebook": "publicaciones/2026-12-24-grupos.txt",
+  "buffer": {
+   "instagram": "6b2d136eb187c1e57cbf6b79",
+   "facebook": "6b2d136e2880381f1957de00",
+   "tiktok": "6b2d136fa67e7d5caa91e05c",
+   "instagram_historia": "6b2d136fa67e7d5caa91e066"
+  },
+  "hora": "18:30",
+  "hora_historia": "18:45"
  }
 ]
