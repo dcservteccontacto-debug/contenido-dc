@@ -151,5 +151,25 @@
   },
   "hora": "18:30",
   "hora_historia": "18:45"
+ },
+ {
+  "fecha": "2026-12-26",
+  "servicio": "wifi",
+  "angulo": "se corta en videollamadas / saludos de Año Nuevo",
+  "titulo": "¿Se congela la videollamada?",
+  "imagen": "imagenes/2026-12-26-wifi.jpg",
+  "historia": "imagenes/2026-12-26-wifi-historia.jpg",
+  "video": "videos/2026-12-26-wifi.mp4",
+  "whatsapp": "publicaciones/2026-12-26-whatsapp.txt",
+  "textos": "publicaciones/2026-12-26-textos.txt",
+  "grupos_facebook": "publicaciones/2026-12-26-grupos.txt",
+  "buffer": {
+   "instagram": "6b2fb6582b0a87107441448e",
+   "facebook": "6b2fb65a73b72b98a41c8154",
+   "tiktok": "6b2fb65a9150bd720aae1a5c",
+   "instagram_historia": "6b2fb65b73b72b98a41c8157"
+  },
+  "hora": "18:30",
+  "hora_historia": "18:45"
  }
 ]
