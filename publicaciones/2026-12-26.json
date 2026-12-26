@@ -1,0 +1,15 @@
+{
+ "servicio": "wifi",
+ "etiqueta": "Saludos de Año Nuevo",
+ "titulo": [
+  "¿Se congela la",
+  "*videollamada*?"
+ ],
+ "frase": "Justo cuando llama la familia de lejos.",
+ "preguntas": [
+  "¿Se pega la imagen?",
+  "¿Se corta el audio?",
+  "¿Mala señal al patio?"
+ ],
+ "llamado": "Que no se corte el saludo"
+}
