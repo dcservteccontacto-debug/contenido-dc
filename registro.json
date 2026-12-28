@@ -171,5 +171,25 @@
   },
   "hora": "18:30",
   "hora_historia": "18:45"
+ },
+ {
+  "fecha": "2026-12-28",
+  "servicio": "camaras",
+  "angulo": "imagen borrosa de noche / noche de Año Nuevo",
+  "titulo": "¿Tu cámara se ve bien de noche?",
+  "imagen": "imagenes/2026-12-28-camaras.jpg",
+  "historia": "imagenes/2026-12-28-camaras-historia.jpg",
+  "video": "videos/2026-12-28-camaras.mp4",
+  "whatsapp": "publicaciones/2026-12-28-whatsapp.txt",
+  "textos": "publicaciones/2026-12-28-textos.txt",
+  "grupos_facebook": "publicaciones/2026-12-28-grupos.txt",
+  "buffer": {
+   "instagram": "6b3259630ccd8b28dfbaa8e1",
+   "facebook": "6b32596408f19e7bb3f9780e",
+   "tiktok": "6b3259640ccd8b28dfbaa8e4",
+   "instagram_historia": "6b325965d281bb90e85f0d87"
+  },
+  "hora": "18:30",
+  "hora_historia": "18:45"
  }
 ]
