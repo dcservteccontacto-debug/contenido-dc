@@ -1,0 +1,15 @@
+{
+ "servicio": "camaras",
+ "etiqueta": "Noche de Año Nuevo",
+ "titulo": [
+  "¿Tu cámara se ve",
+  "*bien de noche*?"
+ ],
+ "frase": "Sales a celebrar y la casa queda sola.",
+ "preguntas": [
+  "¿Se ve borroso?",
+  "¿Reconoces caras?",
+  "¿Te avisa al celu?"
+ ],
+ "llamado": "Revisa tus cámaras antes del 31"
+}
