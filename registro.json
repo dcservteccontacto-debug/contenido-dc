@@ -191,5 +191,25 @@
   },
   "hora": "18:30",
   "hora_historia": "18:45"
+ },
+ {
+  "fecha": "2026-12-30",
+  "servicio": "red",
+  "angulo": "teletrabajo estable / vuelta al trabajo en enero",
+  "titulo": "¿Vuelves a trabajar y se corta todo?",
+  "imagen": "imagenes/2026-12-30-red.jpg",
+  "historia": "imagenes/2026-12-30-red-historia.jpg",
+  "video": "videos/2026-12-30-red.mp4",
+  "whatsapp": "publicaciones/2026-12-30-whatsapp.txt",
+  "textos": "publicaciones/2026-12-30-textos.txt",
+  "grupos_facebook": "publicaciones/2026-12-30-grupos.txt",
+  "buffer": {
+   "instagram": "6b34fc5e98eccc947cb3290a",
+   "facebook": "6b34fc5f066df54c827cdf9e",
+   "tiktok": "6b34fc5f2d966fc1e39a4667",
+   "instagram_historia": "6b34fc606fcef7f14cf543d6"
+  },
+  "hora": "18:30",
+  "hora_historia": "18:45"
  }
 ]
