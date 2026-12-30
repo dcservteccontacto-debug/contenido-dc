@@ -1,0 +1,15 @@
+{
+ "servicio": "red",
+ "etiqueta": "Teletrabajo",
+ "titulo": [
+  "¿Vuelves a trabajar",
+  "*y se corta todo*?"
+ ],
+ "frase": "En enero vuelve el teletrabajo… y los cortes.",
+ "preguntas": [
+  "¿Se cae en reuniones?",
+  "¿Lento al subir algo?",
+  "¿Router en otra pieza?"
+ ],
+ "llamado": "Empieza enero sin cortes"
+}
